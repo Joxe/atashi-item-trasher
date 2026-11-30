@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: Atashi Item Trasher
+## Notes: Automatically deletes certain items from the bag when you pick them up, very configurable if you know Lua.
+## Author: Atashi
+## Version: 1.0
+
+Atashi_ItemTrasher.lua
